@@ -1,0 +1,25 @@
+# Data manipulation
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Machine Learning - Scikit-learn suffit pour tout le TP
+scikit-learn>=1.2.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# Streamlit pour le déploiement professionnel
+streamlit>=1.25.0
+
+# Sauvegarde des modèles
+joblib>=1.2.0
+
+# Visualisation des arbres de décision
+graphviz>=0.20.1
+
+# Utilitaires
+Pillow>=9.5.0
+openpyxl>=3.1.0
+ipywidgets>=8.0.0
